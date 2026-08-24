@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "lang": "es-419",
+  "dir": "ltr",
+  "name": "Life 168",
+  "short_name": "Life 168",
+  "description": "Una encuesta de seis partes que mapea a dónde se va de verdad tu tiempo y tu energía en 16 áreas de la vida, grafica tu portafolio de vida y arma un plan de acción de 30, 60 y 90 días.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8f9fb",
+  "theme_color": "#17458F",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
